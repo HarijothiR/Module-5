@@ -83,5 +83,6 @@ pat.displayPatient()
 ~~~
 ## Sample Output
 <img width="490" height="600" alt="image" src="https://github.com/user-attachments/assets/67fdba9a-e4b0-45d6-904d-abcb838ffb30" />
+
 ## Result
 Thus,the Python program uses Hierarchical Inheritance to input and display Employee and Patient details.
